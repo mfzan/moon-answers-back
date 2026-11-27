@@ -11,10 +11,12 @@ import os
 
 # The entry line. Exactly one line, 1-240 characters, no trailing newline
 # in the output file: the grader reads /output/entry.txt byte for byte.
+# The full stop before the last sentence is the joke's beat: the hold-music
+# setup ends, then the Moon dismisses the wisher in four words.
 ENTRY = (
     "I've been on hold with Earth for 4.5 billion years, "
     "still waiting for a callback \u2014 your wish is important "
-    "to me, please keep staring."
+    "to me. Please keep staring."
 )
 
 
